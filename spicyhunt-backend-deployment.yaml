@@ -19,7 +19,7 @@ spec:
       containers:
         - name: spicyhunt-backend
           image: gitlab.websiteserverhost.net:5050/headless_demo/spicyhunt/backend:latest
-          imagePullPolicy: Always
+          imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 1337
           resources:
